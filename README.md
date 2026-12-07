@@ -4,7 +4,7 @@ I'm Kendra, I like building stuff.
 - Down for collabs, issues, and PRs
 
 ## Projects
-| Project | Note | Description |
+| Project | Stats | Description |
 | ------- | ---- | ----------- |
 | [wassup-hackathon-2026](https://github.com/kendramoss/wassup-hackathon-2026) | Google Cloud Finalists | Unde Labs: predicts CBP country of origin from past rulings & plans production moves |
 | [exsi-lexsi-hackathon](https://github.com/kendramoss/exsi-lexsi-hackathon) | WIP | EvidenceTune: teaches Tiny Aya to update, retain or clarify on corrections based on evidence |
