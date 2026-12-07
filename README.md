@@ -7,7 +7,7 @@ I'm Kendra, I like building stuff.
 | Project | Stats | Description |
 | ------- | ---- | ----------- |
 | [wassup-hackathon-2026](https://github.com/kendramoss/wassup-hackathon-2026) | Google Cloud Finalists | Unde Labs: predicts CBP country of origin from past rulings & plans production moves |
-| [exsi-lexsi-hackathon](https://github.com/kendramoss/exsi-lexsi-hackathon) | WIP | EvidenceTune: teaches Tiny Aya to update, retain or clarify on corrections based on evidence |
+| [exsi-lexsi-hackathon](https://github.com/kendramoss/exsi-lexsi-hackathon) | Done | EvidenceTune: teaches Tiny Aya to update, retain or clarify on corrections based on evidence |
 | [robotArm](https://github.com/kendramoss/robotArm_inverseKinematic) | Works | 6-DOF arm with inverse kinematics, HuskyLens & Favoriot |
 | [mecanum](https://github.com/kendramoss/mecanumv2_states) | Works | Mecanum base control with state machine & IoT gateway |
 | [faultline](https://github.com/Mizore66/faultline) | In Progress | Evidence-first replay for agent-assisted regressions |
