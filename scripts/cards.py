@@ -1,6 +1,6 @@
 """Draw the picture cards for the profile README.
 
-Usage: python scripts/cards.py <out-dir> <monkeytype-name> <chess.com-name>
+Usage: see the bottom of this file.
 Writes typing.svg, chess.svg and project-<n>.svg. If a site can't be
 reached, the card from the last run is kept.
 """
@@ -188,14 +188,18 @@ def keep_last(out, fname):
 
 
 if __name__ == "__main__":
-    out = Path(sys.argv[1])
+    # projects <dir>: the project cards (committed to the repo, redraw by hand)
+    # live <dir> <monkeytype-name> <chess.com-name>: typing and chess (nightly job)
+    mode, out = sys.argv[1], Path(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
-    for fname, fn, arg in (("typing.svg", typing_card, sys.argv[2]),
-                           ("chess.svg", chess_card, sys.argv[3])):
-        try:
-            (out / fname).write_text(fn(arg), encoding="utf-8")
-        except Exception as e:
-            print(f"{fname}: fetch failed ({e})")
-            keep_last(out, fname)
-    for i, p in enumerate(PROJECTS, 1):
-        (out / f"project-{i}.svg").write_text(project_card(*p, featured=(i == 1)), encoding="utf-8")
+    if mode == "projects":
+        for i, p in enumerate(PROJECTS, 1):
+            (out / f"project-{i}.svg").write_text(project_card(*p, featured=(i == 1)), encoding="utf-8")
+    elif mode == "live":
+        for fname, fn, arg in (("typing.svg", typing_card, sys.argv[3]),
+                               ("chess.svg", chess_card, sys.argv[4])):
+            try:
+                (out / fname).write_text(fn(arg), encoding="utf-8")
+            except Exception as e:
+                print(f"{fname}: fetch failed ({e})")
+                keep_last(out, fname)

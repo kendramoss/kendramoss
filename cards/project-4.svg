@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Mecanum base: Mecanum base control with a state machine and an IoT gateway.">
+<style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif;fill:#24292f}.t{font-size:17px;font-weight:600;fill:#2f6fd6}.big{font-size:34px;font-weight:700}.u{font-size:13px;fill:#57606a}.s{font-size:12px;fill:#57606a}.d{font-size:13px}.pill{font-size:11px;font-weight:700;fill:#fff}</style>
+<rect x="0.5" y="0.5" width="399" height="199" rx="8" fill="#fff" stroke="#d0d7de"/>
+<clipPath id="c"><rect x="0.5" y="0.5" width="399" height="199" rx="8"/></clipPath>
+<rect x="0" y="0" width="6" height="200" fill="#2aa6b8" clip-path="url(#c)"/>
+<rect x="324" y="26" width="52" height="23" rx="12" fill="#2aa6b8"/><text x="350" y="41" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#fff">Works</text>
+<rect x="28" y="26" width="64" height="64" rx="14" fill="#2aa6b8"/><g transform="translate(28 26) scale(1.0)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="16" width="28" height="32" rx="4"/><rect x="10" y="14" width="7" height="14" rx="2"/><rect x="47" y="14" width="7" height="14" rx="2"/><rect x="10" y="36" width="7" height="14" rx="2"/><rect x="47" y="36" width="7" height="14" rx="2"/><path d="M11 18l5 6M11 40l5 6M48 24l5-6M48 46l5-6"/></g>
+<text x="110" y="66" style="font-size:21px;font-weight:700;fill:#24292f">Mecanum base</text>
+<text x="28" y="112" style="font-size:13.5px;fill:#3d4b5c">Mecanum base control with a state machine and an</text>
+<text x="28" y="134" style="font-size:13.5px;fill:#3d4b5c">IoT gateway.</text>
+<rect x="28" y="154" width="36" height="22" rx="6" fill="#eef3f8"/><text x="46" y="169" text-anchor="middle" style="font-size:12px;fill:#3d4b5c">C++</text><rect x="72" y="154" width="64" height="22" rx="6" fill="#eef3f8"/><text x="104" y="169" text-anchor="middle" style="font-size:12px;fill:#3d4b5c">Arduino</text><rect x="144" y="154" width="36" height="22" rx="6" fill="#eef3f8"/><text x="162" y="169" text-anchor="middle" style="font-size:12px;fill:#3d4b5c">IoT</text>
+</svg>

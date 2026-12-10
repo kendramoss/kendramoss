@@ -16,8 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Typing, chess and project cards
-        run: python scripts/cards.py dist khermt kmhere
+      - name: Typing and chess cards
+        run: python scripts/cards.py live dist khermt kmhere
       - name: Stats card
         env:
           GITHUB_TOKEN: ${{ github.token }}

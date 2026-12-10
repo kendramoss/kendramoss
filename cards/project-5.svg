@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Faultline: Evidence-first replay for agent-assisted regressions.">
+<style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif;fill:#24292f}.t{font-size:17px;font-weight:600;fill:#2f6fd6}.big{font-size:34px;font-weight:700}.u{font-size:13px;fill:#57606a}.s{font-size:12px;fill:#57606a}.d{font-size:13px}.pill{font-size:11px;font-weight:700;fill:#fff}</style>
+<rect x="0.5" y="0.5" width="399" height="199" rx="8" fill="#fff" stroke="#d0d7de"/>
+<clipPath id="c"><rect x="0.5" y="0.5" width="399" height="199" rx="8"/></clipPath>
+<rect x="0" y="0" width="6" height="200" fill="#2f6fd6" clip-path="url(#c)"/>
+<rect x="283" y="26" width="93" height="23" rx="12" fill="#2f6fd6"/><text x="329" y="41" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#fff">In progress</text>
+<rect x="28" y="26" width="64" height="64" rx="14" fill="#f3f6fa" stroke="#d0d7de"/><g transform="translate(38.2 36.2) scale(0.680)"><g transform="translate(32 32) rotate(45)"><rect x="-18" y="-18" width="36" height="36" rx="9" fill="none" stroke="#333" stroke-width="2.6"/><rect x="-1.3" y="-21.9" width="2.6" height="43.7" fill="#777" transform="translate(-2.6 -2.6) rotate(18)"/></g></g>
+<text x="110" y="66" style="font-size:21px;font-weight:700;fill:#24292f">Faultline</text>
+<text x="28" y="112" style="font-size:13.5px;fill:#3d4b5c">Evidence-first replay for agent-assisted</text>
+<text x="28" y="134" style="font-size:13.5px;fill:#3d4b5c">regressions.</text>
+<rect x="28" y="154" width="30" height="22" rx="6" fill="#eef3f8"/><text x="43" y="169" text-anchor="middle" style="font-size:12px;fill:#3d4b5c">Go</text><rect x="66" y="154" width="84" height="22" rx="6" fill="#eef3f8"/><text x="108" y="169" text-anchor="middle" style="font-size:12px;fill:#3d4b5c">TypeScript</text>
+</svg>
