@@ -1,12 +1,5 @@
 <a href="https://github.com/kendramoss"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2F6FD6&vCenter=true&width=520&lines=I+like+building+stuff;Robots%2C+hackathons%2C+and+bad+chess;Open+to+collabs%2C+issues+and+PRs" alt="I like building stuff"></a>
 
-## Hi there
-I'm Kendra, I like building stuff.
-- Open to joining more projects
-- Down for collabs, issues, and PRs
-
-**Fun fact:** I work like a slingshot: set back, aim and shoot.
-
 ![Profile views](https://komarev.com/ghpvc/?username=kendramoss&color=2f6fd6&style=flat-square&label=Profile+views&base=567)
 
 ## Projects
@@ -43,9 +36,16 @@ I'm Kendra, I like building stuff.
 ![](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 
 ## GitHub stats
-<img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/stats.svg" height="190" alt="GitHub stats">
-<img src="https://streak-stats.demolab.com?user=kendramoss&hide_border=false&ring=2F6FD6&fire=3CCF8E&currStreakLabel=2F6FD6" height="190" alt="GitHub streak">
+<img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/stats.svg" width="49%" alt="GitHub stats">
+<img src="https://streak-stats.demolab.com?user=kendramoss&hide_border=false&ring=2F6FD6&fire=3CCF8E&currStreakLabel=2F6FD6" width="49%" alt="GitHub streak">
 
 ## Typing and chess
 <a href="https://monkeytype.com/profile/khermt"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/typing.svg" width="49%" alt="Monkeytype best scores"></a>
 <a href="https://www.chess.com/member/kmhere"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/chess.svg" width="49%" alt="chess.com ratings"></a>
+
+## About me
+I'm Kendra, I like building stuff.
+- Open to joining more projects
+- Down for collabs, issues, and PRs
+
+**Fun fact:** I work like a slingshot: set back, aim and shoot.

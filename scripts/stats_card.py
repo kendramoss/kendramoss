@@ -65,7 +65,7 @@ def card(login, u):
     top = sorted(langs.items(), key=lambda kv: -kv[1][0])[:6]
     total = sum(v[0] for _, v in top) or 1
 
-    W, H = 495, 210
+    W, H = 495, 195
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
            f'role="img" aria-label="GitHub stats for {escape(login)}">',
            '<style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif;fill:#24292f}'
