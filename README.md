@@ -54,6 +54,16 @@ I'm Kendra, I like building stuff.
 </picture>
 
 <!--TYPING_START-->
+## Typing
+
+I do [Monkeytype](https://monkeytype.com/profile/khermt). My best scores:
+
+| Test | Speed | Accuracy |
+| --- | --- | --- |
+| 15 seconds | **83 wpm** | 100% |
+| 30 seconds | **87 wpm** | 97% |
+
+818 tests finished · 3.4 hours of typing
 <!--TYPING_END-->
 
 <!--CHESS_START-->
@@ -84,4 +94,5 @@ Anyone can play: pick a move below, then press **Create** on the issue that open
 <!--CHESS_END-->
 
 <!--CHESSCOM_START-->
+My own rating on [chess.com](https://www.chess.com/member/kmhere) (still learning): Rapid **546** · Blitz **259** · Bullet **148** · Daily **546** · Puzzles best **1185**
 <!--CHESSCOM_END-->
