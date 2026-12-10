@@ -68,5 +68,5 @@ I do [Monkeytype](https://monkeytype.com/profile/khermt). My best scores:
 
 ## Chess
 <!--CHESSCOM_START-->
-My own rating on [chess.com](https://www.chess.com/member/kmhere) (still learning): Rapid **546** · Blitz **259** · Daily **546** · Puzzles best **1185**
+My own rating on [chess.com](https://www.chess.com/member/kmhere) (still learning): Rapid **546** · Blitz **259** · Puzzles best **1185**
 <!--CHESSCOM_END-->

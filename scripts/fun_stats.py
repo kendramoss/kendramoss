@@ -42,8 +42,7 @@ def typing_section(name):
 def chess_section(name):
     s = get(f"https://api.chess.com/pub/player/{name}/stats")
     parts = []
-    for key, label in (("chess_rapid", "Rapid"), ("chess_blitz", "Blitz"),
-                       ("chess_daily", "Daily")):
+    for key, label in (("chess_rapid", "Rapid"), ("chess_blitz", "Blitz")):
         if key in s and "last" in s[key]:
             parts.append(f"{label} **{s[key]['last']['rating']}**")
     puzzles = s.get("tactics", {}).get("highest", {}).get("rating")
