@@ -7,7 +7,7 @@ I'm Kendra, I like building stuff.
 
 **Fun fact:** I work like a slingshot: set back, aim and shoot.
 
-![Profile views](https://komarev.com/ghpvc/?username=kendramoss&color=2f6fd6&style=flat-square&label=Profile+views)
+![Profile views](https://komarev.com/ghpvc/?username=kendramoss&color=2f6fd6&style=flat-square&label=Profile+views&base=567)
 
 ## Projects
 <a href="https://github.com/kendramoss/wassup-hackathon-2026"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-1.svg" width="49%" alt="Unde Labs"></a>
