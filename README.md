@@ -6,9 +6,8 @@
 ## Projects
 <a href="https://github.com/kendramoss/wassup-hackathon-2026"><img src="cards/project-1.svg" width="100%" alt="Unde Labs"></a>
 <a href="https://github.com/kendramoss/exsi-lexsi-hackathon"><img src="cards/project-2.svg" width="49%" alt="EvidenceTune"></a>
-<a href="https://github.com/kendramoss/robotArm_inverseKinematic"><img src="cards/project-3.svg" width="49%" alt="Robot arm"></a>
-<a href="https://github.com/kendramoss/mecanumv2_states"><img src="cards/project-4.svg" width="49%" alt="Mecanum base"></a>
-<a href="https://github.com/Mizore66/faultline"><img src="cards/project-5.svg" width="49%" alt="Faultline"></a>
+<a href="https://github.com/Mizore66/faultline"><img src="cards/project-3.svg" width="49%" alt="Faultline"></a>
+<img src="cards/autonomous-lab.svg" width="100%" alt="Autonomous Lab: a robot arm and a mecanum car">
 
 ## Technologies I Use
 ![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)

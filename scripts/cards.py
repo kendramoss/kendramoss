@@ -16,6 +16,7 @@ LAST_RUN = "https://raw.githubusercontent.com/kendramoss/kendramoss/output/"
 BLUE, GREEN, TEAL, INK, MUTED = "#2f6fd6", "#3ccf8e", "#2aa6b8", "#24292f", "#57606a"
 
 # (name, status, accent, icon, description, tags). The first one is the featured card.
+# Autonomous Lab (LAB below) gets its own wide card.
 PROJECTS = [
     ("Unde Labs", "Google Cloud Top Finalist", GREEN, "unde",
      "Predicts the CBP country of origin for a manufactured product from past rulings, "
@@ -24,16 +25,18 @@ PROJECTS = [
     ("EvidenceTune", "Done", BLUE, "evidencetune",
      "Teaches Tiny Aya to update, keep or clarify an answer when corrected, based on evidence.",
      ["Python", "Tiny Aya"]),
-    ("Robot arm", "Works", TEAL, "arm",
-     "6-DOF arm with inverse kinematics, HuskyLens and Favoriot.",
-     ["C++", "Python", "HuskyLens"]),
-    ("Mecanum base", "Works", TEAL, "car",
-     "Mecanum base control with a state machine and an IoT gateway.",
-     ["C++", "Arduino", "IoT"]),
     ("Faultline", "In progress", BLUE, "faultline",
      "Evidence-first replay for agent-assisted regressions.",
      ["Go", "TypeScript"]),
 ]
+
+# One project in two repos: each part gets half of the wide card.
+LAB = ("Autonomous Lab", "Works", TEAL, "One project, two builds: a robot arm and a mecanum car.", [
+    ("Robot arm", "arm", "6-DOF arm with inverse kinematics, HuskyLens and Favoriot.",
+     ["C++", "Python", "HuskyLens"]),
+    ("Mecanum car", "car", "Mecanum car control with a state machine and an IoT gateway.",
+     ["C++", "Arduino", "IoT"]),
+])
 
 # White line drawings inside a 64x64 tile.
 ICONS = {
@@ -191,6 +194,27 @@ def project_card(name, status, colour, icon, desc, tag_names, featured=False):
     return frame(w, h, f"{name}: {desc}", "\n".join(body))
 
 
+def lab_card(name, status, colour, desc, parts):
+    """Wide card for a project made of several builds, one panel per build."""
+    w, h = 820, 300
+    body = [pill(w - 24, 26, status, colour, 13),
+            f'<text x="34" y="52" style="font-size:28px;font-weight:700;fill:{INK}">{escape(name)}</text>',
+            f'<text x="34" y="82" style="font-size:15.5px;fill:#3d4b5c">{escape(desc)}</text>']
+    pw, py, ph = (w - 34 * 2 - 16) / 2, 104, h - 104 - 24
+    for i, (pname, icon, pdesc, ptags) in enumerate(parts):
+        px = 34 + i * (pw + 16)
+        body.append(f'<rect x="{px:.0f}" y="{py}" width="{pw:.0f}" height="{ph}" rx="10" '
+                    f'fill="#f8fafc" stroke="#d0d7de"/>')
+        body.append(icon_tile(px + 20, py + 20, colour, icon, 52))
+        body.append(f'<text x="{px + 88:.0f}" y="{py + 53}" '
+                    f'style="font-size:19px;font-weight:700;fill:{INK}">{escape(pname)}</text>')
+        for j, line in enumerate(textwrap.wrap(pdesc, 46)[:2]):
+            body.append(f'<text x="{px + 20:.0f}" y="{py + 98 + j * 20}" '
+                        f'style="font-size:13.5px;fill:#3d4b5c">{escape(line)}</text>')
+        body.append(tags(px + 20, py + ph - 40, ptags))
+    return frame(w, h, f"{name}: {desc}", "\n".join(body))
+
+
 def keep_last(out, fname):
     try:
         with urllib.request.urlopen(LAST_RUN + fname, timeout=20) as r:
@@ -208,6 +232,7 @@ if __name__ == "__main__":
     if mode == "projects":
         for i, p in enumerate(PROJECTS, 1):
             (out / f"project-{i}.svg").write_text(project_card(*p, featured=(i == 1)), encoding="utf-8")
+        (out / "autonomous-lab.svg").write_text(lab_card(*LAB), encoding="utf-8")
     elif mode == "live":
         for fname, fn, arg in (("typing.svg", typing_card, sys.argv[3]),
                                ("chess.svg", chess_card, sys.argv[4])):
