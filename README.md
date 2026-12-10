@@ -1,4 +1,4 @@
-<a href="https://github.com/kendramoss"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2F6FD6&vCenter=true&width=520&lines=Hi%2C+I'm+Kendra;I+like+building+stuff;Robots%2C+hackathons%2C+and+bad+chess;Open+to+collabs%2C+issues+and+PRs" alt="Hi, I'm Kendra. I like building stuff."></a>
+<a href="https://github.com/kendramoss"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2F6FD6&vCenter=true&width=520&lines=I+like+building+stuff;Robots%2C+hackathons%2C+and+bad+chess;Open+to+collabs%2C+issues+and+PRs" alt="I like building stuff"></a>
 
 ## Hi there
 I'm Kendra, I like building stuff.
