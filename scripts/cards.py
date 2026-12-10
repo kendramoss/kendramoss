@@ -17,11 +17,11 @@ BLUE, GREEN, TEAL, INK, MUTED = "#2f6fd6", "#3ccf8e", "#2aa6b8", "#24292f", "#57
 
 # (name, status, accent, icon, description, tags). The first one is the featured card.
 PROJECTS = [
-    ("Unde Labs", "Google Cloud Top Finalist", GREEN, "globe",
+    ("Unde Labs", "Google Cloud Top Finalist", GREEN, "unde",
      "Predicts the CBP country of origin for a manufactured product from past rulings, "
      "then plans the production moves that reach a target origin.",
      ["Go", "TypeScript", "Python", "Google Cloud"]),
-    ("EvidenceTune", "Done", BLUE, "lens",
+    ("EvidenceTune", "Done", BLUE, "evidencetune",
      "Teaches Tiny Aya to update, keep or clarify an answer when corrected, based on evidence.",
      ["Python", "Tiny Aya"]),
     ("Robot arm", "Works", TEAL, "arm",
@@ -30,7 +30,7 @@ PROJECTS = [
     ("Mecanum base", "Works", TEAL, "car",
      "Mecanum base control with a state machine and an IoT gateway.",
      ["C++", "Arduino", "IoT"]),
-    ("Faultline", "In progress", BLUE, "replay",
+    ("Faultline", "In progress", BLUE, "faultline",
      "Evidence-first replay for agent-assisted regressions.",
      ["Go", "TypeScript"]),
 ]
@@ -51,6 +51,23 @@ ICONS = {
     "replay": '<path d="M46 32a14 14 0 1 1-4.1-9.9"/><path d="M43 14v9h-9"/><path d="M28 25v14l11-7z"/>',
 }
 
+
+# Each project's own logo, drawn in a 64x64 box (copied from the project repos).
+LOGOS = {
+    "unde": '<path fill="#13213a" d="M30 30 V4 A26 26 0 0 0 4 30 Z"/>'
+            '<rect fill="#566e9f" x="34" y="4" width="26" height="26"/>'
+            '<circle fill="#566e9f" cx="17" cy="47" r="13"/>'
+            '<path fill="#13213a" d="M34 34 H60 A26 26 0 0 1 34 60 Z"/>',
+    "evidencetune": '<path fill="#0b55b8" d="M30 30 V4 A26 26 0 0 0 4 30 Z"/>'
+                    '<circle fill="#7d9fd4" cx="47" cy="17" r="9"/>'
+                    '<rect fill="#0b55b8" x="4" y="34" width="26" height="26"/>'
+                    '<path fill="#0b55b8" d="M34 34 H60 A26 26 0 0 1 34 60 Z"/>',
+    # FaultLine: a rounded square turned 45 degrees with a grey line through it.
+    "faultline": '<g transform="translate(32 32) rotate(45)">'
+                 '<rect x="-18" y="-18" width="36" height="36" rx="9" fill="none" stroke="#333" stroke-width="2.6"/>'
+                 '<rect x="-1.3" y="-21.9" width="2.6" height="43.7" fill="#777" '
+                 'transform="translate(-2.6 -2.6) rotate(18)"/></g>',
+}
 
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
@@ -107,6 +124,13 @@ def chess_card(name):
 
 def icon_tile(x, y, colour, icon, size=64):
     k = size / 64
+    if icon in LOGOS:
+        # Logos keep their own colours, on a light tile.
+        inner = 0.68 * size
+        return (f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{14 * k:.0f}" '
+                f'fill="#f3f6fa" stroke="#d0d7de"/>'
+                f'<g transform="translate({x + (size - inner) / 2:.1f} {y + (size - inner) / 2:.1f}) '
+                f'scale({inner / 64:.3f})">{LOGOS[icon]}</g>')
     return (f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{14 * k:.0f}" fill="{colour}"/>'
             f'<g transform="translate({x} {y}) scale({k})" fill="none" stroke="#fff" stroke-width="2.6" '
             f'stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g>')
