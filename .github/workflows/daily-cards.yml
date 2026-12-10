@@ -1,0 +1,36 @@
+name: Daily snake and stats
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Stats card
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/stats_card.py ${{ github.repository_owner }} dist/stats.svg
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
