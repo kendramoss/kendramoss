@@ -36,8 +36,7 @@
 ![](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 
 ## GitHub stats
-<img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/stats.svg" width="49%" alt="GitHub stats">
-<img src="https://streak-stats.demolab.com?user=kendramoss&hide_border=false&ring=2F6FD6&fire=3CCF8E&currStreakLabel=2F6FD6" width="49%" alt="GitHub streak">
+<a href="https://github.com/kendramoss?tab=repositories"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/stats.svg" width="49%" alt="GitHub stats"></a> <a href="https://github.com/kendramoss"><img src="https://streak-stats.demolab.com?user=kendramoss&hide_border=false&ring=2F6FD6&fire=3CCF8E&currStreakLabel=2F6FD6" width="49%" alt="GitHub streak"></a>
 
 ## Typing and chess
 <a href="https://monkeytype.com/profile/khermt"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/typing.svg" width="49%" alt="Monkeytype best scores"></a>
