@@ -1,7 +1,7 @@
 <a href="https://github.com/kendramoss"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2F6FD6&vCenter=true&width=520&lines=I+like+building+stuff;Robots%2C+hackathons%2C+and+bad+chess;Open+to+collabs%2C+issues+and+PRs" alt="I like building stuff"></a>
 
 
-![Profile views](https://komarev.com/ghpvc/?username=kendramoss&color=2f6fd6&style=flat-square&label=Profile+views&base=567)
+<img src="cards/eye.svg" height="20" alt="Profile views"><img src="https://komarev.com/ghpvc/?username=kendramoss&color=2f6fd6&style=flat-square&label=&base=567" height="20" alt="">
 
 ## Projects
 <a href="https://github.com/kendramoss/wassup-hackathon-2026"><img src="cards/project-1.svg" width="100%" alt="Unde Labs"></a>
