@@ -154,19 +154,34 @@ def tags(x, y, names):
     return "".join(out)
 
 
+def award_panel(x, y, w, h, colour):
+    """Award block for the featured card: trophy, 'Top Finalist', 'Google Cloud'."""
+    cx = x + w / 2
+    trophy = ('<path d="M12 8h16v8a8 8 0 0 1-16 0z"/><path d="M12 11H8a4 4 0 0 0 4 6"/>'
+              '<path d="M28 11h4a4 4 0 0 1-4 6"/><path d="M20 24v6"/><path d="M14 32h12"/>')
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="#e9f9f1" stroke="#b7ebd2"/>'
+            f'<g transform="translate({cx - 24:.0f} {y + 22}) scale(1.2)" fill="none" stroke="#1f9d63" '
+            f'stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">{trophy}</g>'
+            f'<text x="{cx:.0f}" y="{y + 100}" text-anchor="middle" '
+            f'style="font-size:22px;font-weight:800;fill:#146c45">Top Finalist</text>'
+            f'<text x="{cx:.0f}" y="{y + 124}" text-anchor="middle" '
+            f'style="font-size:14px;font-weight:600;fill:#1f9d63">Google Cloud</text>')
+
+
 def project_card(name, status, colour, icon, desc, tag_names, featured=False):
-    w, h = (820, 210) if featured else (400, 200)
-    body = [pill(w - 24, 26, status, colour, 13 if featured else 11)]
     if featured:
-        # Icon on the left, everything else in a column beside it.
-        x = 160
-        body += [icon_tile(34, 34, colour, icon, 104),
-                 f'<text x="{x}" y="64" style="font-size:30px;font-weight:700;fill:{INK}">{escape(name)}</text>']
-        lines, y0, size = textwrap.wrap(desc, 80)[:2], 100, 15.5
+        # Icon on the left, text in the middle, the award on the right.
+        w, h, x = 820, 230, 160
+        body = [award_panel(w - 230, 24, 206, h - 48, colour),
+                icon_tile(34, 34, colour, icon, 104),
+                f'<text x="{x}" y="64" style="font-size:30px;font-weight:700;fill:{INK}">{escape(name)}</text>']
+        lines, y0, size = textwrap.wrap(desc, 54)[:3], 98, 15.5
         tag_x = x
     else:
-        body += [icon_tile(28, 26, colour, icon, 64),
-                 f'<text x="110" y="66" style="font-size:21px;font-weight:700;fill:{INK}">{escape(name)}</text>']
+        w, h = 400, 200
+        body = [pill(w - 24, 26, status, colour, 11),
+                icon_tile(28, 26, colour, icon, 64),
+                f'<text x="110" y="66" style="font-size:21px;font-weight:700;fill:{INK}">{escape(name)}</text>']
         lines, y0, size = textwrap.wrap(desc, 50)[:2], 112, 13.5
         tag_x = 28
     for i, line in enumerate(lines):
