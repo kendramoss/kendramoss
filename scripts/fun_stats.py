@@ -43,7 +43,7 @@ def chess_section(name):
     s = get(f"https://api.chess.com/pub/player/{name}/stats")
     parts = []
     for key, label in (("chess_rapid", "Rapid"), ("chess_blitz", "Blitz"),
-                       ("chess_bullet", "Bullet"), ("chess_daily", "Daily")):
+                       ("chess_daily", "Daily")):
         if key in s and "last" in s[key]:
             parts.append(f"{label} **{s[key]['last']['rating']}**")
     puzzles = s.get("tactics", {}).get("highest", {}).get("rating")
