@@ -45,5 +45,3 @@
 I'm Kendra, I like building stuff.
 - Open to joining more projects
 - Down for collabs, issues, and PRs
-
-**Fun fact:** I work like a slingshot: set back, aim and shoot.
