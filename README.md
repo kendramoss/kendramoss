@@ -10,11 +10,11 @@ I'm Kendra, I like building stuff.
 ![Profile views](https://komarev.com/ghpvc/?username=kendramoss&color=2f6fd6&style=flat-square&label=Profile+views)
 
 ## Projects
-<a href="https://github.com/kendramoss/wassup-hackathon-2026"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-1.svg" width="400" alt="Unde Labs"></a>
-<a href="https://github.com/kendramoss/exsi-lexsi-hackathon"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-2.svg" width="400" alt="EvidenceTune"></a>
-<a href="https://github.com/kendramoss/robotArm_inverseKinematic"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-3.svg" width="400" alt="Robot arm"></a>
-<a href="https://github.com/kendramoss/mecanumv2_states"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-4.svg" width="400" alt="Mecanum base"></a>
-<a href="https://github.com/Mizore66/faultline"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-5.svg" width="400" alt="Faultline"></a>
+<a href="https://github.com/kendramoss/wassup-hackathon-2026"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-1.svg" width="49%" alt="Unde Labs"></a>
+<a href="https://github.com/kendramoss/exsi-lexsi-hackathon"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-2.svg" width="49%" alt="EvidenceTune"></a>
+<a href="https://github.com/kendramoss/robotArm_inverseKinematic"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-3.svg" width="49%" alt="Robot arm"></a>
+<a href="https://github.com/kendramoss/mecanumv2_states"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-4.svg" width="49%" alt="Mecanum base"></a>
+<a href="https://github.com/Mizore66/faultline"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-5.svg" width="49%" alt="Faultline"></a>
 
 ## Technologies I Use
 ![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -52,5 +52,5 @@ I'm Kendra, I like building stuff.
 </picture>
 
 ## Typing and chess
-<a href="https://monkeytype.com/profile/khermt"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/typing.svg" width="400" alt="Monkeytype best scores"></a>
-<a href="https://www.chess.com/member/kmhere"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/chess.svg" width="400" alt="chess.com ratings"></a>
+<a href="https://monkeytype.com/profile/khermt"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/typing.svg" width="49%" alt="Monkeytype best scores"></a>
+<a href="https://www.chess.com/member/kmhere"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/chess.svg" width="49%" alt="chess.com ratings"></a>
