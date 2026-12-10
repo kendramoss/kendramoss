@@ -66,33 +66,7 @@ I do [Monkeytype](https://monkeytype.com/profile/khermt). My best scores:
 818 tests finished · 3.4 hours of typing
 <!--TYPING_END-->
 
-<!--CHESS_START-->
-## Play chess with me
-
-Anyone can play: pick a move below, then press **Create** on the issue that opens. The board updates in about a minute.
-
-**Game 1** · move 1 · **White to play**
-
-<img src="chess/board.svg" width="400" alt="Chess board, White to play">
-
-<details><summary><b>Choose a move</b></summary>
-
-| Piece | Moves to |
-| --- | --- |
-| Pawn on A2 | [A3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Ca2a3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [A4](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Ca2a4&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-| Pawn on B2 | [B3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cb2b3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [B4](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cb2b4&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-| Pawn on C2 | [C3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cc2c3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [C4](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cc2c4&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-| Pawn on D2 | [D3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cd2d3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [D4](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cd2d4&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-| Pawn on E2 | [E3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Ce2e3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [E4](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Ce2e4&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-| Pawn on F2 | [F3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cf2f3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [F4](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cf2f4&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-| Pawn on G2 | [G3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cg2g3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [G4](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cg2g4&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-| Pawn on H2 | [H3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Ch2h3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [H4](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Ch2h4&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-| Knight on B1 | [A3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cb1a3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [C3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cb1c3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-| Knight on G1 | [F3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cg1f3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.), [H3](https://github.com/kendramoss/kendramoss/issues/new?title=chess%7Cmove%7Cg1h3&body=Just%20press%20%2A%2ACreate%2A%2A%2C%20nothing%20to%20change.%20Your%20move%20is%20played%20in%20about%20a%20minute.) |
-
-</details>
-<!--CHESS_END-->
-
+## Chess
 <!--CHESSCOM_START-->
 My own rating on [chess.com](https://www.chess.com/member/kmhere) (still learning): Rapid **546** · Blitz **259** · Bullet **148** · Daily **546** · Puzzles best **1185**
 <!--CHESSCOM_END-->
