@@ -10,7 +10,7 @@ I'm Kendra, I like building stuff.
 ![Profile views](https://komarev.com/ghpvc/?username=kendramoss&color=2f6fd6&style=flat-square&label=Profile+views&base=567)
 
 ## Projects
-<a href="https://github.com/kendramoss/wassup-hackathon-2026"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-1.svg" width="49%" alt="Unde Labs"></a>
+<a href="https://github.com/kendramoss/wassup-hackathon-2026"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-1.svg" width="100%" alt="Unde Labs"></a>
 <a href="https://github.com/kendramoss/exsi-lexsi-hackathon"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-2.svg" width="49%" alt="EvidenceTune"></a>
 <a href="https://github.com/kendramoss/robotArm_inverseKinematic"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-3.svg" width="49%" alt="Robot arm"></a>
 <a href="https://github.com/kendramoss/mecanumv2_states"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-4.svg" width="49%" alt="Mecanum base"></a>

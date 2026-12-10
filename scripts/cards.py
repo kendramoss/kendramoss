@@ -15,18 +15,41 @@ UA = {"User-Agent": "kendramoss-profile-readme (github.com/kendramoss)"}
 LAST_RUN = "https://raw.githubusercontent.com/kendramoss/kendramoss/output/"
 BLUE, GREEN, TEAL, INK, MUTED = "#2f6fd6", "#3ccf8e", "#2aa6b8", "#24292f", "#57606a"
 
+# (name, status, accent, icon, description, tags). The first one is the featured card.
 PROJECTS = [
-    ("Unde Labs", "Google Cloud Top Finalist", GREEN,
-     "Predicts the CBP country of origin from past rulings and plans production moves."),
-    ("EvidenceTune", "Done", BLUE,
-     "Teaches Tiny Aya to update, keep or clarify an answer when corrected, based on evidence."),
-    ("Robot arm", "Works", TEAL,
-     "6-DOF arm with inverse kinematics, HuskyLens and Favoriot."),
-    ("Mecanum base", "Works", TEAL,
-     "Mecanum base control with a state machine and an IoT gateway."),
-    ("Faultline", "In progress", BLUE,
-     "Evidence-first replay for agent-assisted regressions."),
+    ("Unde Labs", "Google Cloud Top Finalist", GREEN, "globe",
+     "Predicts the CBP country of origin for a manufactured product from past rulings, "
+     "then plans the production moves that reach a target origin.",
+     ["Go", "TypeScript", "Python", "Google Cloud"]),
+    ("EvidenceTune", "Done", BLUE, "lens",
+     "Teaches Tiny Aya to update, keep or clarify an answer when corrected, based on evidence.",
+     ["Python", "Tiny Aya"]),
+    ("Robot arm", "Works", TEAL, "arm",
+     "6-DOF arm with inverse kinematics, HuskyLens and Favoriot.",
+     ["C++", "Python", "HuskyLens"]),
+    ("Mecanum base", "Works", TEAL, "car",
+     "Mecanum base control with a state machine and an IoT gateway.",
+     ["C++", "Arduino", "IoT"]),
+    ("Faultline", "In progress", BLUE, "replay",
+     "Evidence-first replay for agent-assisted regressions.",
+     ["Go", "TypeScript"]),
 ]
+
+# White line drawings inside a 64x64 tile.
+ICONS = {
+    "globe": '<circle cx="32" cy="32" r="17"/><ellipse cx="32" cy="32" rx="7" ry="17"/>'
+             '<path d="M15 32h34M18 23h28M18 41h28"/>',
+    "lens": '<rect x="14" y="12" width="26" height="34" rx="3"/><path d="M20 21h14M20 28h10"/>'
+            '<circle cx="38" cy="38" r="8"/><path d="M44 44l7 7"/>',
+    "arm": '<path d="M14 52h22"/><path d="M25 52V44"/><path d="M25 44L33 26L47 22"/>'
+           '<circle cx="25" cy="44" r="3"/><circle cx="33" cy="26" r="3"/>'
+           '<path d="M47 22l4-5M47 22l5 3"/>',
+    "car": '<rect x="18" y="16" width="28" height="32" rx="4"/>'
+           '<rect x="10" y="14" width="7" height="14" rx="2"/><rect x="47" y="14" width="7" height="14" rx="2"/>'
+           '<rect x="10" y="36" width="7" height="14" rx="2"/><rect x="47" y="36" width="7" height="14" rx="2"/>'
+           '<path d="M11 18l5 6M11 40l5 6M48 24l5-6M48 46l5-6"/>',
+    "replay": '<path d="M46 32a14 14 0 1 1-4.1-9.9"/><path d="M43 14v9h-9"/><path d="M28 25v14l11-7z"/>',
+}
 
 
 def get(url):
@@ -82,14 +105,52 @@ def chess_card(name):
     return number_card("Chess on chess.com", items, "Still learning", "chess.com ratings")
 
 
-def project_card(name, status, colour, desc):
-    w, h = 400, 120
-    pill_w = 14 + 6.6 * len(status)
-    lines = textwrap.wrap(desc, 58)[:3]
-    body = [f'<text x="25" y="36" class="t">{escape(name)}</text>',
-            f'<rect x="{w - 25 - pill_w:.0f}" y="20" width="{pill_w:.0f}" height="22" rx="11" fill="{colour}"/>',
-            f'<text x="{w - 25 - pill_w / 2:.0f}" y="35" class="pill" text-anchor="middle">{escape(status)}</text>']
-    body += [f'<text x="25" y="{66 + i * 19}" class="d">{escape(l)}</text>' for i, l in enumerate(lines)]
+def icon_tile(x, y, colour, icon, size=64):
+    k = size / 64
+    return (f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{14 * k:.0f}" fill="{colour}"/>'
+            f'<g transform="translate({x} {y}) scale({k})" fill="none" stroke="#fff" stroke-width="2.6" '
+            f'stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g>')
+
+
+def pill(x_right, y, text, colour, size=12):
+    w = 18 + 0.62 * size * len(text)
+    return (f'<rect x="{x_right - w:.0f}" y="{y}" width="{w:.0f}" height="{size + 12}" rx="{(size + 12) / 2:.0f}" fill="{colour}"/>'
+            f'<text x="{x_right - w / 2:.0f}" y="{y + size + 4}" text-anchor="middle" '
+            f'style="font-size:{size}px;font-weight:700;fill:#fff">{escape(text)}</text>')
+
+
+def tags(x, y, names):
+    out = []
+    for n in names:
+        w = 16 + 6.8 * len(n)
+        out.append(f'<rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="22" rx="6" fill="#eef3f8"/>'
+                   f'<text x="{x + w / 2:.0f}" y="{y + 15}" text-anchor="middle" '
+                   f'style="font-size:12px;fill:#3d4b5c">{escape(n)}</text>')
+        x += w + 8
+    return "".join(out)
+
+
+def project_card(name, status, colour, icon, desc, tag_names, featured=False):
+    w, h = (820, 210) if featured else (400, 200)
+    clip = f'<clipPath id="c"><rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="8"/></clipPath>'
+    body = [clip, f'<rect x="0" y="0" width="6" height="{h}" fill="{colour}" clip-path="url(#c)"/>',
+            pill(w - 24, 26, status, colour, 13 if featured else 11)]
+    if featured:
+        # Icon on the left, everything else in a column beside it.
+        x = 160
+        body += [icon_tile(34, 34, colour, icon, 104),
+                 f'<text x="{x}" y="64" style="font-size:30px;font-weight:700;fill:{INK}">{escape(name)}</text>']
+        lines, y0, size = textwrap.wrap(desc, 80)[:2], 100, 15.5
+        tag_x = x
+    else:
+        body += [icon_tile(28, 26, colour, icon, 64),
+                 f'<text x="110" y="66" style="font-size:21px;font-weight:700;fill:{INK}">{escape(name)}</text>']
+        lines, y0, size = textwrap.wrap(desc, 50)[:2], 112, 13.5
+        tag_x = 28
+    for i, line in enumerate(lines):
+        body.append(f'<text x="{tag_x}" y="{y0 + i * (size + 8):.0f}" '
+                    f'style="font-size:{size}px;fill:#3d4b5c">{escape(line)}</text>')
+    body.append(tags(tag_x, h - 46, tag_names))
     return frame(w, h, f"{name}: {desc}", "\n".join(body))
 
 
@@ -113,4 +174,4 @@ if __name__ == "__main__":
             print(f"{fname}: fetch failed ({e})")
             keep_last(out, fname)
     for i, p in enumerate(PROJECTS, 1):
-        (out / f"project-{i}.svg").write_text(project_card(*p), encoding="utf-8")
+        (out / f"project-{i}.svg").write_text(project_card(*p, featured=(i == 1)), encoding="utf-8")
