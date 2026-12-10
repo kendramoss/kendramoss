@@ -53,6 +53,9 @@ I'm Kendra, I like building stuff.
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/snake.svg">
 </picture>
 
+<!--TYPING_START-->
+<!--TYPING_END-->
+
 <!--CHESS_START-->
 ## Play chess with me
 
@@ -79,3 +82,6 @@ Anyone can play: pick a move below, then press **Create** on the issue that open
 
 </details>
 <!--CHESS_END-->
+
+<!--CHESSCOM_START-->
+<!--CHESSCOM_END-->
