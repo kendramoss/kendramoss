@@ -10,13 +10,11 @@ I'm Kendra, I like building stuff.
 ![Profile views](https://komarev.com/ghpvc/?username=kendramoss&color=2f6fd6&style=flat-square&label=Profile+views)
 
 ## Projects
-| Project | Stats | Description |
-| ------- | ---- | ----------- |
-| [wassup-hackathon-2026](https://github.com/kendramoss/wassup-hackathon-2026) | Google Cloud Top Finalists | Unde Labs: predicts CBP country of origin from past rulings & plans production moves |
-| [exsi-lexsi-hackathon](https://github.com/kendramoss/exsi-lexsi-hackathon) | Done | EvidenceTune: teaches Tiny Aya to update, retain or clarify on corrections based on evidence |
-| [robotArm](https://github.com/kendramoss/robotArm_inverseKinematic) | Works | 6-DOF arm with inverse kinematics, HuskyLens & Favoriot |
-| [mecanum](https://github.com/kendramoss/mecanumv2_states) | Works | Mecanum base control with state machine & IoT gateway |
-| [faultline](https://github.com/Mizore66/faultline) | In Progress | Evidence-first replay for agent-assisted regressions |
+<a href="https://github.com/kendramoss/wassup-hackathon-2026"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-1.svg" width="400" alt="Unde Labs"></a>
+<a href="https://github.com/kendramoss/exsi-lexsi-hackathon"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-2.svg" width="400" alt="EvidenceTune"></a>
+<a href="https://github.com/kendramoss/robotArm_inverseKinematic"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-3.svg" width="400" alt="Robot arm"></a>
+<a href="https://github.com/kendramoss/mecanumv2_states"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-4.svg" width="400" alt="Mecanum base"></a>
+<a href="https://github.com/Mizore66/faultline"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/project-5.svg" width="400" alt="Faultline"></a>
 
 ## Technologies I Use
 ![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -53,20 +51,6 @@ I'm Kendra, I like building stuff.
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/snake.svg">
 </picture>
 
-<!--TYPING_START-->
-## Typing
-
-I do [Monkeytype](https://monkeytype.com/profile/khermt). My best scores:
-
-| Test | Speed | Accuracy |
-| --- | --- | --- |
-| 15 seconds | **83 wpm** | 100% |
-| 30 seconds | **87 wpm** | 97% |
-
-818 tests finished · 3.4 hours of typing
-<!--TYPING_END-->
-
-## Chess
-<!--CHESSCOM_START-->
-My own rating on [chess.com](https://www.chess.com/member/kmhere) (still learning): Rapid **546** · Blitz **259** · Puzzles best **1185**
-<!--CHESSCOM_END-->
+## Typing and chess
+<a href="https://monkeytype.com/profile/khermt"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/typing.svg" width="400" alt="Monkeytype best scores"></a>
+<a href="https://www.chess.com/member/kmhere"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/chess.svg" width="400" alt="chess.com ratings"></a>
