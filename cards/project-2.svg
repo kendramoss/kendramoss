@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="EvidenceTune: Teaches Tiny Aya to update, keep or clarify an answer when corrected, based on evidence.">
 <style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif;fill:#24292f}.t{font-size:17px;font-weight:600;fill:#2f6fd6}.big{font-size:34px;font-weight:700}.u{font-size:13px;fill:#57606a}.s{font-size:12px;fill:#57606a}.d{font-size:13px}.pill{font-size:11px;font-weight:700;fill:#fff}</style>
 <rect x="0.5" y="0.5" width="399" height="199" rx="8" fill="#fff" stroke="#d0d7de"/>
-<clipPath id="c"><rect x="0.5" y="0.5" width="399" height="199" rx="8"/></clipPath>
-<rect x="0" y="0" width="6" height="200" fill="#2f6fd6" clip-path="url(#c)"/>
 <rect x="331" y="26" width="45" height="23" rx="12" fill="#2f6fd6"/><text x="353" y="41" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#fff">Done</text>
 <rect x="28" y="26" width="64" height="64" rx="14" fill="#f3f6fa" stroke="#d0d7de"/><g transform="translate(38.2 36.2) scale(0.680)"><path fill="#0b55b8" d="M30 30 V4 A26 26 0 0 0 4 30 Z"/><circle fill="#7d9fd4" cx="47" cy="17" r="9"/><rect fill="#0b55b8" x="4" y="34" width="26" height="26"/><path fill="#0b55b8" d="M34 34 H60 A26 26 0 0 1 34 60 Z"/></g>
 <text x="110" y="66" style="font-size:21px;font-weight:700;fill:#24292f">EvidenceTune</text>

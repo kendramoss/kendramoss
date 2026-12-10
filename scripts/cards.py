@@ -156,9 +156,7 @@ def tags(x, y, names):
 
 def project_card(name, status, colour, icon, desc, tag_names, featured=False):
     w, h = (820, 210) if featured else (400, 200)
-    clip = f'<clipPath id="c"><rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="8"/></clipPath>'
-    body = [clip, f'<rect x="0" y="0" width="6" height="{h}" fill="{colour}" clip-path="url(#c)"/>',
-            pill(w - 24, 26, status, colour, 13 if featured else 11)]
+    body = [pill(w - 24, 26, status, colour, 13 if featured else 11)]
     if featured:
         # Icon on the left, everything else in a column beside it.
         x = 160
