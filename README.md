@@ -46,11 +46,6 @@ I'm Kendra, I like building stuff.
 <img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/stats.svg" height="190" alt="GitHub stats">
 <img src="https://streak-stats.demolab.com?user=kendramoss&hide_border=false&ring=2F6FD6&fire=3CCF8E&currStreakLabel=2F6FD6" height="190" alt="GitHub streak">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kendramoss/kendramoss/output/snake-dark.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/snake.svg">
-</picture>
-
 ## Typing and chess
 <a href="https://monkeytype.com/profile/khermt"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/typing.svg" width="49%" alt="Monkeytype best scores"></a>
 <a href="https://www.chess.com/member/kmhere"><img src="https://raw.githubusercontent.com/kendramoss/kendramoss/output/chess.svg" width="49%" alt="chess.com ratings"></a>
