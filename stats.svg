@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub stats for kendramoss">
+<style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif;fill:#24292f}.t{font-size:17px;font-weight:600;fill:#2f6fd6}.l{font-size:13px}.v{font-size:13px;font-weight:700}.s{font-size:11px;fill:#57606a}</style>
+<rect x="0.5" y="0.5" width="494" height="194" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="25" y="35" class="t">kendramoss's GitHub stats</text>
+<text x="25" y="68" class="l">Stars earned</text><text x="200" y="68" class="v" text-anchor="end">3</text>
+<text x="25" y="93" class="l">Commits this year</text><text x="200" y="93" class="v" text-anchor="end">0</text>
+<text x="25" y="118" class="l">Pull requests</text><text x="200" y="118" class="v" text-anchor="end">0</text>
+<text x="25" y="143" class="l">Issues opened</text><text x="200" y="143" class="v" text-anchor="end">0</text>
+<text x="25" y="168" class="l">Public repos</text><text x="200" y="168" class="v" text-anchor="end">6</text>
+<text x="240" y="62" class="l" style="font-weight:600">Top languages (public repos)</text>
+<clipPath id="r"><rect x="240" y="74" width="230" height="8" rx="4"/></clipPath><g clip-path="url(#r)">
+<rect x="240.0" y="74" width="138.3" height="8" fill="#00ADD8"/>
+<rect x="377.8" y="74" width="39.7" height="8" fill="#3572A5"/>
+<rect x="417.0" y="74" width="27.4" height="8" fill="#3178c6"/>
+<rect x="443.9" y="74" width="15.0" height="8" fill="#f1e05a"/>
+<rect x="458.5" y="74" width="9.5" height="8" fill="#e34c26"/>
+<rect x="467.4" y="74" width="3.1" height="8" fill="#663399"/>
+</g>
+<circle cx="245" cy="101" r="5" fill="#00ADD8"/><text x="255" y="105" class="s">Go 59.9%</text>
+<circle cx="363" cy="101" r="5" fill="#3572A5"/><text x="373" y="105" class="s">Python 17.0%</text>
+<circle cx="245" cy="125" r="5" fill="#3178c6"/><text x="255" y="129" class="s">TypeScript 11.7%</text>
+<circle cx="363" cy="125" r="5" fill="#f1e05a"/><text x="373" y="129" class="s">JavaScript 6.3%</text>
+<circle cx="245" cy="149" r="5" fill="#e34c26"/><text x="255" y="153" class="s">HTML 3.9%</text>
+<circle cx="363" cy="149" r="5" fill="#663399"/><text x="373" y="153" class="s">CSS 1.1%</text>
+</svg>
