@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox="0 0 400 165" role="img" aria-label="chess.com ratings">
+<style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif;fill:#24292f}.t{font-size:17px;font-weight:600;fill:#2f6fd6}.big{font-size:34px;font-weight:700}.u{font-size:13px;fill:#57606a}.s{font-size:12px;fill:#57606a}.d{font-size:13px}.pill{font-size:11px;font-weight:700;fill:#fff}</style>
+<rect x="0.5" y="0.5" width="399" height="164" rx="8" fill="#fff" stroke="#d0d7de"/>
+<text x="25" y="35" class="t">Chess on chess.com</text>
+<text x="25" y="88" class="big">546</text><text x="25" y="110" class="u">Rapid</text>
+<text x="142" y="88" class="big">259</text><text x="142" y="110" class="u">Blitz</text>
+<text x="258" y="88" class="big">1185</text><text x="258" y="110" class="u">Puzzles best</text>
+<text x="25" y="145" class="s">Still learning</text>
+</svg>
